@@ -20,7 +20,7 @@
 I'm Elvis, <!--a passionate software engineering student at ALX Africa/Holberton School, dedicated to honing my skills in application development, and software systems as I strive to excel in the dynamic field of software development.--> a young, passionate software engineer committed to producing high-quality applications and software systems, continually striving for excellence in the dynamic field of software development with a primary focus on the backend.
 
 - Currently working on:
-- [Epubespiar](https://github.com/rezzcode/Epubespiar), a browser extension that helps you read EPUB files right in your browser.
+- [Epubespiar (Flanreader)](https://github.com/rezzcode/Epubespiar), a browser extension that helps you read EPUB files right in your browser.
 - [Mprufer](https://validmarks.netlify.app), a student marks validation platform that helps lecturers and examiners provide accurate results to the student portal.
 
 I am also an open-Sourcerer and seeking more opportunities to collaborate on any. If you would like to reach me, you can achieve that through my: [Gmail](mailto:rezzcode.me@gmail.com) .
